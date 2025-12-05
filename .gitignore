@@ -1,0 +1,6 @@
+composer.lock
+vendor/
+.venv/
+.env
+package-lock.json
+node_modules/
