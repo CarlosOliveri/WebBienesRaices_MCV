@@ -4,3 +4,4 @@ vendor/
 .env
 package-lock.json
 node_modules/
+DB/

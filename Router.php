@@ -25,6 +25,7 @@ class Router{
             $fn = $this->rutasPOST[$urlActual] ?? null;
         }
 
+
         if($fn){
             call_user_func($fn,$this);
         }else{
